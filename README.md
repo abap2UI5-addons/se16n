@@ -12,6 +12,17 @@
 [![check-abap2UI5](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fabap2UI5-addons%2Fse16n%2Fbadges%2Fcheck-abap2ui5.json)](https://github.com/abap2UI5-addons/se16n/actions/workflows/ci.yaml)
 [![abap2UI5](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fabap2UI5-addons%2Fse16n%2Fbadges%2Fabap2ui5.json)](https://github.com/abap2UI5-addons/se16n/actions/workflows/ci.yaml)
 
+> [!WARNING]
+> **Legacy - superseded by [app-system-cockpit](https://github.com/abap2UI5-addons/app-system-cockpit).**
+> se16n is no longer developed. app-system-cockpit combines table-maintenance,
+> se16n and table-content-loader in one app and builds on
+> [ui-toolkit](https://github.com/abap2UI5-addons/ui-toolkit) instead of
+> layout-management, popups and range-filter: `z2ui5_cl_se16_app_01` here is `z2ui5_cl_asc_app_select` there, `z2ui5_cl_se16_app_02` is `z2ui5_cl_asc_app_display`. Both can stay installed
+> side by side - see
+> [Switching from table-maintenance, se16n or table-content-loader](https://github.com/abap2UI5-addons/app-system-cockpit#switching-from-table-maintenance-se16n-or-table-content-loader).
+> Saved layouts and variants are not taken over. New installations should use
+> app-system-cockpit.
+
 **Browse and filter table content in your browser - the classic SE16N, as an abap2UI5 app.**
 Enter a table name, narrow the selection with select-options for every field,
 pick a saved layout and see the result as a table whose columns you can
