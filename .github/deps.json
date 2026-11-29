@@ -1,4 +1,10 @@
 {
-  "abap2UI5-addons/layout-management": { "branch": "main", "sha": "f6baf2a616d1490edfb24101e844bc708a37919c" },
-  "abap2UI5-addons/range-filter": { "branch": "main", "sha": "ba9bacd4ede6686ae2f62cf4e0dac8faf0f0dbde" }
+  "abap2UI5-addons/layout-management": {
+    "branch": "main",
+    "sha": "08f236f11563a98ad1666b1dd4a7446509052d71"
+  },
+  "abap2UI5-addons/range-filter": {
+    "branch": "main",
+    "sha": "41b0218d10e7ba6aced9417956b072706d9db6e6"
+  }
 }
